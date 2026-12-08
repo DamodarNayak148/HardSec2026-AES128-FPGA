@@ -1,0 +1,27 @@
+Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+----------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2017.4.1 (win64) Build 2117270 Tue Jan 30 15:32:00 MST 2018
+| Date         : Sat Nov 21 18:47:22 2026
+| Host         : Pheonix running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -file D:/IIIT-HardSecHackathon/vivado_ready/reports/area_hierarchical.rpt
+| Design       : aes128
+| Device       : 7a35tcsg324-1
+| Design State : Synthesized
+----------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++----------+--------+------------+------------+---------+------+------+--------+--------+--------------+
+| Instance | Module | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | DSP48 Blocks |
++----------+--------+------------+------------+---------+------+------+--------+--------+--------------+
+| aes128   |  (top) |       2146 |       2146 |       0 |    0 | 1682 |      0 |      0 |            0 |
++----------+--------+------------+------------+---------+------+------+--------+--------+--------------+
+
+

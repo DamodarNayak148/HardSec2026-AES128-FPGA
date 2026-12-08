@@ -1,0 +1,11 @@
+{
+  "true_key": "2b7e151628aed2a6abf7158809cf4f3c",
+  "stage1_recovered_key": "2b7e151628aed2a6abf7158809cf4f3c",
+  "stage2_recovered_key": "45b68b839368181d4ee004b9f9d71982",
+  "stage1_bytes_recovered": 16,
+  "stage2_bytes_recovered": 0,
+  "stage1_mean_peak_corr": 0.9096231108054359,
+  "stage2_mean_true_corr": 0.07820045033465067,
+  "stage1_max_tvla_t": 32.79477581093224,
+  "stage2_max_tvla_t": 1.7055894418671946
+}
