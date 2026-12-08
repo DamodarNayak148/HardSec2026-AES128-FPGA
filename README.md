@@ -202,6 +202,15 @@ yosys -p "read_verilog stage1_design/aes128_sbox_bp.v stage2_hardened/aes128_sbo
 
 ---
 
+## Team VISC
+
+- [@DamodarNayak148](https://github.com/DamodarNayak148)
+- [@Naguhegde](https://github.com/Naguhegde)
+- [@RuthuparnaCS](https://github.com/RuthuparnaCS)
+- [@Srujan101010](https://github.com/Srujan101010)
+
+---
+
 ## References
 
 1. **NIST FIPS 197:** *Advanced Encryption Standard (AES)*, National Institute of Standards and Technology, 2001. https://csrc.nist.gov/publications/detail/fips/197/final
